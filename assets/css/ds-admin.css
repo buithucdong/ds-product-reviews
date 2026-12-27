@@ -1,0 +1,61 @@
+.ds-color-picker {
+  max-width: 100px;
+}
+
+.form-table .wp-picker-container {
+  display: inline-block;
+}
+
+.form-table .wp-picker-container .wp-color-result {
+  margin-top: 0;
+}
+
+/* ── Two-column layout: Colors + Preview ── */
+.ds-admin-layout {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 40px;
+  align-items: start;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 1200px) {
+  .ds-admin-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Preview panel ── */
+.ds-admin-layout__preview {
+  position: sticky;
+  top: 40px;
+}
+
+.ds-admin-layout__preview > h2 {
+  margin-top: 0;
+}
+
+.ds-admin-preview {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 24px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.ds-admin-preview .ds-reviews-wrapper {
+  grid-template-columns: 240px 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 1400px) {
+  .ds-admin-preview .ds-reviews-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Disable button clicks in preview */
+.ds-admin-preview .ds-reviews-btn,
+.ds-admin-preview .ds-reviews-filter {
+  pointer-events: none;
+}
